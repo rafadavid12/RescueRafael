@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "582261875781",
+    "project_id": "rescuerafael",
+    "storage_bucket": "rescuerafael.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:582261875781:android:adca87dd056ce21e6d2f2c",
+        "android_client_info": {
+          "package_name": "com.example.rescuerafael"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgJTuc9XjDky-306cObHrlo3gztf3CT7U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
